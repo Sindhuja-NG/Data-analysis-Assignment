@@ -1,6 +1,6 @@
 Day1-Dataset Exploration
 
-##Dataset Used:
+#Dataset Used:
 
 Teen mental Health Dataset
 
@@ -10,7 +10,7 @@ Teen mental Health Dataset
 
 -The Dataset is a structured type Dataset
 
-##Key Observations
+#Key Observations
 
 1.The dataset includes both Numerical(age,sleep hours,Screen time) and categorical(gender,Ssocial_interaction_level,Platform_usage)data
 
